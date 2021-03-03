@@ -10,8 +10,9 @@ In order to contribute you need to install qtcreator open-source IDE.
 Now two projects have to be compiled, first the libraries that contains the code, and then the CLI.
 
 ### Generate library libblinkyApploader.so
-Switch to *layer2_base* branch and download [apploader2.zip](https://disc.univ-fcomte.fr/gitlab/flassabe/apploader2/commits/layer2_base)
-Unzip in your local workspace directory
+Switch to *layer2_base* branch and clone from the repo or download [apploader2.zip](https://github.com/ProgrammableMatterProject/bb-apploader/archive/73aeedf7b7afec1f12ca46c72cd25130406a18a2.zip)
+
+Unzip it in your local workspace directory
 
 `cd BBV2/apploader2.git`
 
@@ -22,8 +23,9 @@ Then execute _Clean_, _qmake_, _Build all_
 
 The file `/build-blinkyApploader-Desktop-Debug/libblinkyApploader.so.1.0.0` (> 1MB) should have been created.
 ___
-Download [apploader-cli.zip](https://disc.univ-fcomte.fr/gitlab/flassabe/apploader-cli/)
-Unzip in your local workspace directory
+Clone from the repo or download [apploader-cli.zip](https://github.com/ProgrammableMatterProject/bb-cli/archive/eb8d3fba7675fd90ef8f780e0d7b5c709b378eee.zip)
+
+Unzip it in your local workspace directory
 
 `cd ../apploader-cli.git`
 
@@ -137,7 +139,7 @@ Closing port
 
 ### Install the development environment
 We now know how to send basic commands to the BB and we will learn how to send a whole application/program through the CLI/IHM.
-Applications are located at [/gitlab/flassabe/bbv2-application](https://disc.univ-fcomte.fr/gitlab/flassabe/bbv2-application)
+Applications are located at [bb-applications](https://github.com/ProgrammableMatterProject/bb-applications)
 Let’s take `distance_gradient` as an example. First, you need to download *OpenSTM32CubeIDE* and extract `STM32IDE-1.0.1.tar.gz` to your favorite folder.
 To launch the IDE run `/stm32cubeide_x.x.x/stm32cubeide`
 Then import our example as follows:

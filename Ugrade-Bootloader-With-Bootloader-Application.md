@@ -7,7 +7,7 @@ When we want to send control commands from the CLI towards the BB we first proce
 
 Now we want to deploy an application whose only purpose is to upgrade the bootloader
 
-`./blinkyApploaderCLI -p 2020-07-08-Bootloader-as-application-aligned.hex` [download file]()
+`./blinkyApploaderCLI -p 2020-07-08-Bootloader-as-application-aligned.hex` [download file](http://ceram.pu-pm.univ-fcomte.fr:5015/visiblesim/doc/blinkyblocks/2020-07-08-Bootloader-as-application-aligned.hex)
 
 All the BB should gradually turn to green (as if it was a progress bar)
 When all of them are a 100% green, jump to the start address of the application in Flash memory with:
@@ -16,13 +16,13 @@ When all of them are a 100% green, jump to the start address of the application 
 
 All the BB should turn magenta when they are ready
 
-_For a reminder of available commands please refer to [help](https://disc.univ-fcomte.fr/gitlab/flassabe/apploader-cli/wikis/Installation-and-Programming-of-Blinky-Blocks-V2#generate-library-libblinkyapploader-so)._
+_For a reminder of available commands please refer to [help](https://github.com/ProgrammableMatterProject/BlinkyBlocks/wiki/Installation-and-Programming-Blinky-Blocks-V2/#help)._
 
 ## Upgrade the bootloader from the application you uploaded
 Now the BB are ready to receive the new bootloader, we upload the file
 
 `./blinkyApploaderCLI -t -c 0`
-`./blinkyApploaderCLI -p 2020-09-21-Bootloader.hex` [download file]()
+`./blinkyApploaderCLI -p 2020-09-21-Bootloader.hex` [download file](http://ceram.pu-pm.univ-fcomte.fr:5015/visiblesim/doc/blinkyblocks/2020-09-21-Bootloader.hex)
 
 ## Rebooting the bootloader
 When all the BB are a 100% green, cut the power and wait for all of them to switch off (including the white LED indicator from power supply blocks)

@@ -59,6 +59,8 @@ Now everything should be ready to launch. Try to display the help with :
 `./blinkyApploaderCLI -h`
 You must get:
 
+### Help
+
 ```javascript
 Usage: ./blinkyApploaderCLI
     -h display this message

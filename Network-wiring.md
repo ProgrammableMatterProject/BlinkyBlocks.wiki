@@ -1,4 +1,5 @@
 ![CLion Settings](https://services-stgi.pu-pm.univ-fcomte.fr/visiblesim/images/wikis/bb%20network%20wiring.png)
+
 *Wiring help with ESP32 Feather Huzzah*
 
 ### TOP FACE (from center)

@@ -4,4 +4,5 @@
 2. [Ugrade Bootloader With Bootloader Application](../../bb-bootloader/wiki/Ugrade-Bootloader-With-Bootloader-Application) 🔐 
 3. [Upload And Run A New Application](../wiki/Upload-And-Run-A-New-Application)
 4. [Application Auto Start At Boot](../wiki/Application-Auto-Start-At-Boot)
+5. [Wiring For Wireless Networking](../wiki/Wiring-For-Wireless-Networking)
 

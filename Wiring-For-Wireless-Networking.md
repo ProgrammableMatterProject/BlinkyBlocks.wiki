@@ -2,7 +2,7 @@
 
 ![CLion Settings](https://services-stgi.pu-pm.univ-fcomte.fr/visiblesim/images/wikis/bb%20network%20wiring.png)
 
-*Wiring help with ESP32 Feather Huzzah*
+*Wiring help with ESP32 Feather Huzzah. Any similarities with a Google Home Mini are fortuitous ⚪ *
 
 ### TOP FACE (from center)
 - GND <> GND

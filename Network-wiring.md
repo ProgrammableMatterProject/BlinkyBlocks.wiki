@@ -1,3 +1,5 @@
+⚠️ **Do not connect ESP's USB to Blinky's 5V if the ESP is still connected to computer with USB cable.**
+
 ![CLion Settings](https://services-stgi.pu-pm.univ-fcomte.fr/visiblesim/images/wikis/bb%20network%20wiring.png)
 
 *Wiring help with ESP32 Feather Huzzah*
